@@ -76,7 +76,7 @@ const App = () => {
               type="text" 
               name="custom-value" 
               id="custom-value" 
-              placeholder="0" 
+              placeholder="custom" 
               value={tip}
               onChange={(e) => {
                 setTip(Number(e.target.value))
