@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+@tailwind utilities;
+
+html,
+#root,
+body{
+    @apply bg-blue-200;
+    font-family: 'Space Mono', monospace;
+    /* background-color:aquamarine; */
+    font-weight: 800;
+}
+
+:root{
+    --text-color: hsl(0, 100%, 100%);
+    --placeholder: hsl(184, 14%, 56%);
+    --bg-input-50: hsl(189, 47%, 97%);
+    --text-white-50: hsl(189, 47%, 97%);
+    --bg-tips: hsl(183, 100%, 15%);
+    --bg-result: hsl(183, 100%, 15%);
+    --bg-green-400:hsl(183, 64%, 22%);
+    --color-green-100: hsl(172, 84%, 43%);
+}
+.tips{
+    background-color: var(--bg-tips);
+    color: var(--text-color);
+}
+.tips{
+    @apply hover:bg-[var(--color-green-100)] hover:scale-110
+}
